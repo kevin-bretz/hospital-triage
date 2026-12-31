@@ -1,7 +1,7 @@
 # Multi-Agent Hospital Triage
 
 A simulated hospital where a language model reads a patient's measurements and decides which specialists should see
-them. Solo project from my master's at Leiden University, by Kevin Bretz. Each specialist is a random forest for
+them. Solo project for the Agentic LLMs course at Leiden University, by Kevin Bretz. Each specialist is a random forest for
 diabetes, breast cancer or heart disease, and all agents work through one shared context. The trained forests are also on
 Hugging Face: [kevin-bretz/hospital-triage](https://huggingface.co/kevin-bretz/hospital-triage).
 
@@ -66,4 +66,4 @@ Every run writes its tables and plots into `results/`, with the settings in the 
 
 The project started from a course skeleton, which provided the simulation loop, the prompt and the first version of the
 training script. The language model planner's checks, the verifier, the reviewer, the liver and retrieval options, the
-held-out split and the analysis are mine.
+held-out split and the analysis were added in this project.
