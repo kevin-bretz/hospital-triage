@@ -1,0 +1,11 @@
+feature,at_least,note
+Glucose,140,"Glucose is the plasma glucose 2 hours after a glucose drink. 140 mg/dL or more is impaired glucose tolerance and 200 or more is diabetes (WHO)."
+BMI,30,"A BMI of 30 or more is obesity, a main risk factor for type 2 diabetes."
+exang,1,"exang=1 means angina (chest pain) during exercise, a typical sign of coronary heart disease."
+oldpeak,2,"oldpeak is the ST depression in the exercise ECG. 2 or more is a clearly abnormal exercise test and points to coronary heart disease."
+ca,1,"ca is the number of major heart vessels marked on fluoroscopy. In this data 1 or more goes together with heart disease."
+trestbps,140,"A resting blood pressure of 140 mmHg or more is hypertension, a risk factor for heart disease."
+chol,240,"A total cholesterol of 240 mg/dL or more is high, a risk factor for heart disease."
+mean radius,15,"mean radius is the size of the cell nuclei in a breast biopsy. In this data malignant tumours average 17.5 and benign ones 12.1, so 15 or more points to breast cancer."
+Total_Bilirubin,1.3,"A total bilirubin above 1.2 mg/dL is above the normal range and points to a liver or bile problem."
+AST,41,"An AST above 40 U/L is above the normal range and points to damaged liver cells."

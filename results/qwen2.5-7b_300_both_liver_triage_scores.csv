@@ -1,0 +1,17 @@
+routing,disease,routed,positive,precision,recall,f1
+LLM,diabetes,300,101,0.337,1.0,0.504
+LLM,breast_cancer,137,110,0.365,0.455,0.405
+LLM,heart,300,135,0.45,1.0,0.621
+LLM,liver,300,218,0.727,1.0,0.842
+LLM + verifier,diabetes,300,101,0.337,1.0,0.504
+LLM + verifier,breast_cancer,176,110,0.506,0.809,0.622
+LLM + verifier,heart,300,135,0.45,1.0,0.621
+LLM + verifier,liver,300,218,0.727,1.0,0.842
+rules only,diabetes,74,101,0.757,0.554,0.64
+rules only,breast_cancer,80,110,0.975,0.709,0.821
+rules only,heart,168,135,0.667,0.83,0.739
+rules only,liver,198,218,0.823,0.748,0.784
+route everything,diabetes,300,101,0.337,1.0,0.504
+route everything,breast_cancer,300,110,0.367,1.0,0.537
+route everything,heart,300,135,0.45,1.0,0.621
+route everything,liver,300,218,0.727,1.0,0.842

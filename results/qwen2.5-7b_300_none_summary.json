@@ -1,0 +1,40 @@
+{
+ "model": "qwen2.5:7b",
+ "patients": 300,
+ "llm_calls": 300,
+ "seconds_per_call": 2.04,
+ "guard": "none",
+ "retried": 0,
+ "fallbacks": 0,
+ "copied_example": 300,
+ "routes_per_patient": {
+  "2": 300
+ },
+ "primary_counts": {
+  "heart": 300
+ },
+ "primary_is_a_present_disease": 0.45,
+ "patients_with_no_present_disease": 78,
+ "patients_with_several_present_diseases": 108,
+ "llm_route_rate_by_rule": {
+  "diabetes": {
+   "routed when the rule fires": 1.0,
+   "routed when it does not": 1.0
+  },
+  "breast_cancer": {
+   "routed when the rule fires": 0.0,
+   "routed when it does not": 0.0
+  },
+  "heart": {
+   "routed when the rule fires": 1.0,
+   "routed when it does not": 1.0
+  }
+ },
+ "verifier_added_tasks": 80,
+ "verifier_added_that_were_positive": 78,
+ "executor_test_accuracy": {
+  "diabetes": 0.812,
+  "breast": 0.947,
+  "heart": 0.852
+ }
+}
